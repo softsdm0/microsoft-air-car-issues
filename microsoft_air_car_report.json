@@ -1,1 +1,13 @@
-ewogICJBaXJTaW0iOiAxOCwKICAiQ29udG9zb0FpciI6IDAsCiAgIkFpclNpbS1OZXVySVBTMjAxOS1Ecm9uZS1SYWNpbmciOiAwLAogICJBaXJTaW0tRHJvbmUtUmFjaW5nLVZBRS1JbWl0YXRpb24iOiAwLAogICJBaXJTaW0tRHJvbmUtUmFjaW5nLUxhYiI6IDAsCiAgIkFJUmVmZXJlbmNlQXJjaGl0ZWN0dXJlcyI6IDAsCiAgIkFpclNpbS1Ecm9uZS1SYWNpbmctTGFiLVNvdXJjZSI6IDAsCiAgIkFpcmJhbmREYXRhIjogMCwKICAiYXBhY2hlLWFpcmZsb3ctbWljcm9zb2Z0LWZhYnJpYy1wbHVnaW4iOiAwLAogICJhaXJmbG93LXByb3ZpZGVycy1taWNyb3NvZnQtZmFicmljIjogMCwKICAiZmFicmljLWFpcmZsb3ctYXBpLWNsaWVudC1zYW1wbGUiOiAwCn0K
+{
+  "AirSim": 18,
+  "ContosoAir": 0,
+  "AirSim-NeurIPS2019-Drone-Racing": 0,
+  "AirSim-Drone-Racing-VAE-Imitation": 0,
+  "AirSim-Drone-Racing-Lab": 0,
+  "AIReferenceArchitectures": 0,
+  "AirSim-Drone-Racing-Lab-Source": 0,
+  "AirbandData": 0,
+  "apache-airflow-microsoft-fabric-plugin": 0,
+  "airflow-providers-microsoft-fabric": 0,
+  "fabric-airflow-api-client-sample": 0
+}
